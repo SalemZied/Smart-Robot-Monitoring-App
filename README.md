@@ -123,3 +123,79 @@ Le serveur backend utilise :
 
 ---
 
+## 🤖 Robot autonome
+
+<p align="center">
+  <img src="images/RobotAutonome.jpg" alt="Robot autonome du projet" width="650" />
+</p>
+
+## 📱 Aperçu de l’application
+
+Les captures ci-dessous présentent les principales étapes d’utilisation de l’application, dans l’ordre du parcours : ajout d’un appareil, configuration Wi-Fi, sélection d’un robot, consultation des données et contrôle du robot.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/image%205.jpg" alt="Écran d’accueil RobotRadar" width="220" />
+      <br />
+      <strong>1. Accueil — RobotRadar</strong>
+      <br />
+      Ajouter un nouveau robot ou accéder à un appareil déjà configuré.
+    </td>
+    <td align="center" width="50%">
+      <img src="images/image%201.jpg" alt="Écran de scan Wi-Fi" width="220" />
+      <br />
+      <strong>2. Scan Wi-Fi</strong>
+      <br />
+      Scanner le QR code Wi-Fi du robot ou saisir les informations manuellement.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/image%206.jpg" alt="Formulaire de configuration Wi-Fi" width="220" />
+      <br />
+      <strong>3. Configuration Wi-Fi</strong>
+      <br />
+      Renseigner le nom du réseau (SSID) et son mot de passe, puis envoyer les paramètres au robot.
+    </td>
+    <td align="center" width="50%">
+      <img src="images/image%207.jpg" alt="Liste des robots enregistrés" width="220" />
+      <br />
+      <strong>4. Mes robots</strong>
+      <br />
+      Consulter les robots enregistrés et accéder à l’appareil souhaité.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/image%202.jpg" alt="Tableau de bord du robot" width="220" />
+      <br />
+      <strong>5. Tableau de bord</strong>
+      <br />
+      Suivre l’état de connexion ainsi que les mesures de température, d’humidité et de gaz.
+    </td>
+    <td align="center" width="50%">
+      <img src="images/image%203.jpg" alt="Historique des mesures et graphique" width="220" />
+      <br />
+      <strong>6. Historique</strong>
+      <br />
+      Consulter les relevés enregistrés, les statistiques et l’évolution des mesures.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="images/image%204.jpg" alt="Contrôle automatique du robot" width="220" />
+      <br />
+      <strong>7. Contrôle automatique</strong>
+      <br />
+      Activer le mode automatique avec le radar d’évitement d’obstacles.
+    </td>
+    <td align="center" width="50%">
+      <img src="images/image%208.jpg" alt="Contrôle manuel du robot" width="220" />
+      <br />
+      <strong>8. Contrôle manuel</strong>
+      <br />
+      Diriger le robot à l’aide des commandes directionnelles et du bouton STOP.
+    </td>
+  </tr>
+</table>
